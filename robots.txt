@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kefelo.github.io/sitemap.xml
