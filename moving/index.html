@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>כמה עולה הובלת דירה 2026? מחשבון הערכת מחיר | Kefelo</title><meta name="description" content="הערכת מחיר להובלת דירה בישראל 2026 לפי מספר חדרים ומרחק, כולל מנוף ועונה. קבלו טווח מחיר ובקשו הצעות.">
+<link rel="canonical" href="https://kefelo.github.io/moving/">
+<style>body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#f8fafc;color:#1f2937;line-height:1.7}
+header{background:#1f4e79;color:#fff;padding:28px 20px;text-align:center}header a{color:#cfe3f5}h1{margin:0;font-size:1.7rem}
+main{max-width:760px;margin:0 auto;padding:18px}section{background:#fff;border-radius:10px;padding:18px 22px;margin:16px 0;box-shadow:0 1px 3px #0001}
+label{display:block;margin:10px 0 4px;font-weight:bold}input,select{width:100%;box-sizing:border-box;padding:10px;border:1px solid #cbd5e1;border-radius:6px;font-size:1rem}
+button{margin-top:14px;background:#0f766e;color:#fff;border:0;border-radius:8px;padding:11px 22px;font-size:1rem;cursor:pointer}
+.res{margin-top:16px;background:#ecfdf5;border-radius:8px;padding:12px 16px;display:none}.res b{color:#0f766e}table{border-collapse:collapse;width:100%}td{padding:5px 0;border-bottom:1px solid #e5e7eb}td:last-child{text-align:left}
+.note{font-size:.85rem;color:#64748b}footer{text-align:center;color:#64748b;padding:20px;font-size:.85rem}ul.l a{color:#1f4e79}</style></head>
+<body><header><h1>כמה עולה הובלת דירה?</h1><p><a href="/tools/">כל המחשבונים</a> · <a href="/">Kefelo</a></p></header><main><section><p>טווחי מחיר להובלת דירה בישראל לפי מספר חדרים ומרחק. הטווחים מבוססים על מחירון מקובל שפורסם ב-2026 (אביטל השכרת רכב) ועל תוספות מדווחות ממחירונים אחרים. המחיר הסופי תלוי בקומה, במעלית, בכמות התכולה ובעונה.</p>
+<label>גודל הדירה</label><select id="r"><option value="0">חדר / סטודיו</option><option value="1">2 חדרים</option><option value="2" selected>3 חדרים</option><option value="3">4 חדרים</option><option value="4">5 חדרים</option><option value="5">6 חדרים ומעלה</option></select>
+<label>מרחק</label><select id="d"><option value="0">באותה עיר</option><option value="1">בין ערים (עד 50 ק"מ)</option><option value="2">מרחק ארוך (מעל 50 ק"מ)</option></select>
+<label><input type="checkbox" id="c" style="width:auto"> צריך מנוף (ספה או מקרר לא עוברים בחדר המדרגות)</label>
+<label><input type="checkbox" id="s" style="width:auto"> חודשי הקיץ (יולי עד ספטמבר)</label>
+<button onclick="calc()">חשב טווח מחיר</button><div class="res" id="res"></div></section>
+<section><b>שאלות על המחיר?</b> <a href="mailto:zentabo@proton.me?subject=%D7%91%D7%A7%D7%A9%D7%AA%20%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8%20%D7%9C%D7%94%D7%95%D7%91%D7%9C%D7%AA%20%D7%93%D7%99%D7%A8%D7%94&body=%D7%9E%D7%99%D7%A7%D7%95%D7%9D%20%D7%90%D7%99%D7%A1%D7%95%D7%A3%2C%20%D7%9E%D7%99%D7%A7%D7%95%D7%9D%20%D7%99%D7%A2%D7%93%2C%20%D7%92%D7%95%D7%93%D7%9C%20%D7%93%D7%99%D7%A8%D7%94%2C%20%D7%A7%D7%95%D7%9E%D7%94%2C%20%D7%AA%D7%90%D7%A8%D7%99%D7%9A%3A">כתבו לנו במייל</a>. אנחנו אתר מידע ולא חברת הובלות.</section>
+<section class="note">הערכה כללית בלבד. מחירים לפני הנחות ותוספות כמו אריזה, פירוק והרכבה. מנוף: תוספת של כ-500 עד 800 ש"ח, עונת שיא: תוספת של כ-20% עד 30% (לפי מחירון המוביל אלי, 2026).</section></main><footer>Kefelo · מדריכים וכלים לעסקים ולמשפחות</footer>
+<script>const f=n=>Math.round(n).toLocaleString('he-IL')+' ₪';const T=[[[1000,1600],[1400,2000],[1800,2500]],[[1300,1900],[1700,2500],[2200,3000]],[[1800,2600],[2400,3400],[2900,4200]],[[2300,3200],[3000,4200],[3600,5400]],[[2800,3800],[3700,5100],[4400,6600]],[[3400,4500],[4500,6400],[5500,8000]]];
+function calc(){const r=+document.getElementById('r').value,d=+document.getElementById('d').value;let [a,b]=T[r][d];if(document.getElementById('c').checked){a+=500;b+=800}if(document.getElementById('s').checked){a*=1.2;b*=1.3}
+const e=document.getElementById('res');e.innerHTML='טווח מחיר משוער: <b>'+f(a)+' עד '+f(b)+'</b>';e.style.display='block'}</script></body></html>
