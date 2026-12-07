@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מחשבון שעות נוספות 125% ו-150% | Kefelo</title><meta name="description" content="חישוב שכר שעות נוספות לפי חוק שעות עבודה ומנוחה: 125% לשעתיים הראשונות ו-150% מעבר לכך.">
+<link rel="canonical" href="https://kefelo.github.io/tools/overtime.html">
+<style>body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#f8fafc;color:#1f2937;line-height:1.7}
+header{background:#1f4e79;color:#fff;padding:28px 20px;text-align:center}header a{color:#cfe3f5}h1{margin:0;font-size:1.7rem}
+main{max-width:760px;margin:0 auto;padding:18px}section{background:#fff;border-radius:10px;padding:18px 22px;margin:16px 0;box-shadow:0 1px 3px #0001}
+label{display:block;margin:10px 0 4px;font-weight:bold}input,select{width:100%;box-sizing:border-box;padding:10px;border:1px solid #cbd5e1;border-radius:6px;font-size:1rem}
+button{margin-top:14px;background:#0f766e;color:#fff;border:0;border-radius:8px;padding:11px 22px;font-size:1rem;cursor:pointer}
+.res{margin-top:16px;background:#ecfdf5;border-radius:8px;padding:12px 16px;display:none}.res b{color:#0f766e}table{border-collapse:collapse;width:100%}td{padding:5px 0;border-bottom:1px solid #e5e7eb}td:last-child{text-align:left}
+.note{font-size:.85rem;color:#64748b}footer{text-align:center;color:#64748b;padding:20px;font-size:.85rem}ul.l a{color:#1f4e79}</style></head>
+<body><header><h1>מחשבון שעות נוספות</h1><p><a href="/tools/">כל המחשבונים</a> · <a href="/">Kefelo</a></p></header><main>
+<section><p>לפי סעיף 16 לחוק שעות עבודה ומנוחה, על שתי השעות הנוספות הראשונות ביום משלמים לפחות 125% מהשכר הרגיל ועל כל שעה נוספת אחריהן לפחות 150%. עבודה בשבת או בחג מחויבת לרוב ב-150%.</p><label>שכר לשעה רגילה (₪)</label><input id="w" type="number" value="50" min="0" step="0.5">
+<label>שעות נוספות ב-125% (שעתיים ראשונות ביום)</label><input id="h1" type="number" value="2" min="0" step="0.25">
+<label>שעות נוספות ב-150% (מהשעה השלישית)</label><input id="h2" type="number" value="1" min="0" step="0.25">
+<button onclick="calc()">חשב</button><div class="res" id="res"></div></section><section class="note">המחשבון נותן הערכה כללית בלבד ואינו ייעוץ מס, משפטי או פנסיוני. הנתונים מבוססים על פרסומי רשות המסים והביטוח הלאומי לשנת 2026. הנתונים נשארים בדפדפן ולא נשלחים לשום מקום.</section>
+<section><b>צריכים עזרה בסדר בקבצים, תמלול או הגהה?</b> <a href="/">לשירותי Kefelo</a></section>
+</main><footer>Kefelo · מחשבונים חינמיים לשכירים ולעסקים</footer><script>const f=n=>Math.round(n).toLocaleString('he-IL')+' ₪';const g=id=>parseFloat(document.getElementById(id).value)||0;const show=h=>{const r=document.getElementById('res');r.innerHTML=h;r.style.display='block'};function calc(){const w=g('w'),a=g('h1'),b=g('h2');const x=w*1.25*a,y=w*1.5*b;
+show('125%: '+f(x)+'<br>150%: '+f(y)+'<br>סה"כ שעות נוספות: <b>'+f(x+y)+'</b>')}</script></body></html>
